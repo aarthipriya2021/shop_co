@@ -67,7 +67,7 @@ const ProductsPage: React.FC = () => {
     {
       id: 9,
       title: "Loose Fit Bermuda Shorts",
-      price: "80",
+      price: 80, // ✅ number
       oldPrice: 160,
       image: "/img_09.png",
       rating: 3.5,

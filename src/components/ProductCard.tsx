@@ -9,7 +9,6 @@ interface ProductProps {
   image: string;
   rating: number;
 }
-
 const ProductCard: React.FC<ProductProps> = ({
   title,
   price,
