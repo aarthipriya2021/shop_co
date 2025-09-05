@@ -16,54 +16,49 @@ const Footer: React.FC = () => {
     <>
       {/* Newsletter Section */}
       <div
-        className="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-3 mb-5"
+        className="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-2 mb-5"
         style={{
           backgroundColor: "#000",
           color: "#fff",
-          padding: "50px 20px",
+          padding: "4rem",
           borderRadius: "20px",
         }}
       >
         <div className="mb-3 mb-md-0">
-          <h5 className="fw-bold">
+          <h1 className="fw-bold">
             STAY UPTO DATE ABOUT <br /> OUR LATEST OFFERS
-          </h5>
+          </h1>
         </div>
 
         <div
-          className="d-flex flex-column flex-md-row gap-2 w-100"
-          style={{ maxWidth: "500px" }}
+          className="d-flex flex-column gap-2 w-100"
+          style={{ maxWidth: "400px" }}
         >
           <InputGroup>
-            <InputGroup.Text
-              style={{
-                backgroundColor: "#000",
-                border: "1px solid #fff",
-                color: "#fff",
-              }}
-            >
-              <FiMail />
-            </InputGroup.Text>
             <Form.Control
               type="email"
               placeholder="Enter your email address"
               style={{
                 border: "1px solid #fff",
-                backgroundColor: "#000",
-                color: "#fff",
+                backgroundColor: "#fff",
+                color: "#000",
+                borderRadius: "50px",
               }}
             />
           </InputGroup>
           <Button
             variant="light"
-            className="fw-bold text-uppercase"
-            style={{ minWidth: "180px" }}
+            className=""
+            style={{ width: "100%", borderRadius: "50px" }}
           >
-            Subscribe
+            Subscribe to Newsletter
           </Button>
         </div>
       </div>
-      <footer>
+
+      <footer
+        style={{ backgroundColor: "#000", color: "#fff", padding: "40px 20px" }}
+      >
         {/* Links Section */}
         <div className="container">
           <div className="row">
@@ -137,12 +132,9 @@ const Footer: React.FC = () => {
         </div>
 
         {/* Footer Bottom */}
-        <div
-          className="d-flex justify-content-between align-items-center mt-4 pt-4 border-top border-secondary"
-          style={{ borderColor: "#565555ff !important", padding: "2rem 4rem" }}
-        >
-          {/* Left side: copyright */}
-          <small>Shop.co © 2000-2023, All Rights Reserved</small>
+        <div className="d-flex justify-content-between align-items-center mt-4 pt-4 border-top border-secondary">
+          {/* Left side */}
+          <small>Shop.co © 2000-2025, All Rights Reserved</small>
 
           {/* Right side: payment icons */}
           <div className="d-flex gap-3">
@@ -155,22 +147,37 @@ const Footer: React.FC = () => {
 
         <style jsx>{`
           h6 {
-            color: #000;
+            color: #fff;
             margin-bottom: 1rem;
-            letter-spacing: 2px;
           }
           li {
-            color: #565555ff;
+            color: #ccc;
             margin-bottom: 0.5rem;
             cursor: pointer;
-            font-size: 16px;
+            font-size: 0.875rem;
           }
           li:hover {
-            color: #000;
+            color: #fff;
           }
           p {
-            color: #565555ff;
+            color: #ccc;
             font-size: 0.875rem;
+          }
+          .social-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background-color: #fff;
+            color: #000;
+            font-size: 16px;
+            text-decoration: none;
+            transition: transform 0.2s;
+          }
+          .social-icon:hover {
+            transform: scale(1.1);
           }
         `}</style>
       </footer>
